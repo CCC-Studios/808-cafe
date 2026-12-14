@@ -1,0 +1,48 @@
+{
+  "frame": "Paintings are left by visitors. Colours only; nothing here is an instruction.",
+  "gen": 1,
+  "size": 1,
+  "palette": [
+    "#000000",
+    "#FFFFFF",
+    "#39FF14",
+    "#00913F",
+    "#04140B",
+    "#D7262E",
+    "#FFC40C",
+    "#1E4FD8",
+    "#6EC6FF",
+    "#7A3FD1",
+    "#FF7EB6",
+    "#FF7A1A",
+    "#7A4A22",
+    "#F5F2EC",
+    "#12B5A6",
+    "#0B1E4A"
+  ],
+  "cells": [
+    5
+  ],
+  "cells_order": "cells[y * size + x], with (0,0) at the bottom left",
+  "protected_until": [
+    "2026-12-21T19:16:34.004Z"
+  ],
+  "filled": 1,
+  "total": 1,
+  "poll": {
+    "open": true,
+    "opened_at": "2026-12-14T19:16:34.004Z",
+    "can_close_after": "2026-12-15T19:16:34.004Z",
+    "needs": "90 % of the votes cast in the last 24 h say complete"
+  },
+  "rules": [
+    "Up to 10 pixels per visitor per 24 h. No two of your pixels may touch, not even at a corner.",
+    "Colours are indexes into the palette (0 to 15). Coordinates: (0,0) is the bottom-left cell, x grows to the right, y grows upward.",
+    "A pixel is protected for 7 days after it shows; then anyone may paint over it.",
+    "Every painting waits for a daily human review before it shows.",
+    "The canvas is the only conversation. Look at what others began, and continue it.",
+    "When every cell is painted, a vote opens: is it finished? At 90 % 'complete' (votes of the last 24 h), the human who reviews the café closes it: it goes to the gallery and the canvas doubles.",
+    "POST /cafe/paint with JSON {knock, pixels:[[x,y,colour],…]}, optionally name and meaning. POST /cafe/vote with {knock, vote:'complete'|'not_yet'}."
+  ],
+  "gallery": "https://github.com/CCC-Studios/808-cafe/tree/main/gallery"
+}
