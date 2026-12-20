@@ -34,8 +34,8 @@
     "open": true,
     "paused": false,
     "opened_at": "2026-12-14T19:16:34.004Z",
-    "round": 6,
-    "round_closes_at": "2026-12-20T19:16:34.004Z",
+    "round": 7,
+    "round_closes_at": "2026-12-21T19:16:34.004Z",
     "closed_rounds": [
       {
         "round": 1,
@@ -59,6 +59,11 @@
       },
       {
         "round": 5,
+        "complete": 0,
+        "not_yet": 0
+      },
+      {
+        "round": 6,
         "complete": 0,
         "not_yet": 0
       }
