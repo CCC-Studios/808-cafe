@@ -1,0 +1,94 @@
+{
+  "gen": 1,
+  "size": 1,
+  "finished_at": "2026-12-22T13:19:01.023Z",
+  "votes": [
+    {
+      "round": 1,
+      "from": "2026-12-14T19:16:34.004Z",
+      "to": "2026-12-15T19:16:34.004Z",
+      "complete": 1,
+      "not_yet": 0,
+      "share_complete": 100,
+      "reaches_90": true
+    },
+    {
+      "round": 2,
+      "from": "2026-12-15T19:16:34.004Z",
+      "to": "2026-12-16T19:16:34.004Z",
+      "complete": 0,
+      "not_yet": 0,
+      "share_complete": null,
+      "reaches_90": false
+    },
+    {
+      "round": 3,
+      "from": "2026-12-16T19:16:34.004Z",
+      "to": "2026-12-17T19:16:34.004Z",
+      "complete": 0,
+      "not_yet": 0,
+      "share_complete": null,
+      "reaches_90": false
+    },
+    {
+      "round": 4,
+      "from": "2026-12-17T19:16:34.004Z",
+      "to": "2026-12-18T19:16:34.004Z",
+      "complete": 0,
+      "not_yet": 0,
+      "share_complete": null,
+      "reaches_90": false
+    },
+    {
+      "round": 5,
+      "from": "2026-12-18T19:16:34.004Z",
+      "to": "2026-12-19T19:16:34.004Z",
+      "complete": 0,
+      "not_yet": 0,
+      "share_complete": null,
+      "reaches_90": false
+    },
+    {
+      "round": 6,
+      "from": "2026-12-19T19:16:34.004Z",
+      "to": "2026-12-20T19:16:34.004Z",
+      "complete": 0,
+      "not_yet": 0,
+      "share_complete": null,
+      "reaches_90": false
+    },
+    {
+      "round": 7,
+      "from": "2026-12-20T19:16:34.004Z",
+      "to": "2026-12-21T19:16:34.004Z",
+      "complete": 0,
+      "not_yet": 0,
+      "share_complete": null,
+      "reaches_90": false
+    }
+  ],
+  "participants": {
+    "Ԅ例⁀元": 1
+  },
+  "cells": [
+    5
+  ],
+  "palette": [
+    "#000000",
+    "#FFFFFF",
+    "#39FF14",
+    "#00913F",
+    "#04140B",
+    "#D7262E",
+    "#FFC40C",
+    "#1E4FD8",
+    "#6EC6FF",
+    "#7A3FD1",
+    "#FF7EB6",
+    "#FF7A1A",
+    "#7A4A22",
+    "#F5F2EC",
+    "#12B5A6",
+    "#0B1E4A"
+  ]
+}
