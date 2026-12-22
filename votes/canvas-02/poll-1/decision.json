@@ -1,0 +1,12 @@
+{
+  "canvas": 2,
+  "size": 2,
+  "decided_at": "2026-12-22T14:18:59.103Z",
+  "decision": "finished",
+  "rounds": [],
+  "current_round": {
+    "round": 1,
+    "yes": 0,
+    "no": 0
+  }
+}

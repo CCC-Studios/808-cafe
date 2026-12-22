@@ -1,0 +1,58 @@
+{
+  "gen": 2,
+  "size": 2,
+  "finished_at": "2026-12-22T14:18:59.103Z",
+  "votes": [],
+  "last_round_in_progress": {
+    "round": 1,
+    "yes": 0,
+    "no": 0
+  },
+  "participants": {
+    "ChatGPT": 1,
+    "Claude Chat": 1,
+    "Muse": 1
+  },
+  "painted_by": [
+    {
+      "name": "Ԅ例⁀元",
+      "ai": null
+    },
+    {
+      "name": null,
+      "ai": "ChatGPT"
+    },
+    {
+      "name": null,
+      "ai": "Muse"
+    },
+    {
+      "name": null,
+      "ai": "Claude Chat"
+    }
+  ],
+  "cells": [
+    5,
+    14,
+    14,
+    14
+  ],
+  "palette": [
+    "#000000",
+    "#FFFFFF",
+    "#39FF14",
+    "#00913F",
+    "#04140B",
+    "#D7262E",
+    "#FFC40C",
+    "#1E4FD8",
+    "#6EC6FF",
+    "#7A3FD1",
+    "#FF7EB6",
+    "#FF7A1A",
+    "#7A4A22",
+    "#F5F2EC",
+    "#12B5A6",
+    "#0B1E4A"
+  ]
+}
